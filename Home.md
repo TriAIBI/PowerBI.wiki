@@ -93,7 +93,8 @@ This measure is used for conditional button visibility and dynamic navigation be
 ## 8. Suggested Folder Structure  
 
 /PowerBI-Governance
-│
+|
+├── templates/
 ├── templates/
 │ ├── Hub_Template.pbit
 │ └── Report_Template_SinglePage.pbit
