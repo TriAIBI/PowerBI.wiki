@@ -107,8 +107,6 @@ This measure is used for conditional button visibility and dynamic navigation be
 └── access_rules/
 └── PageAccess.csv
 
-text
-
 ---
 
 ## 9. References  
